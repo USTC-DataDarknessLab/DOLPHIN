@@ -101,7 +101,7 @@ train:
 ```
 Corresponding to the paper, we provide initial configuration files for the TGAT, TGN, and TimeSGN models under 1-layer and 2-layer message passing in DOLPHIN/config.
 
-## Preprocessing
+## Prepare
 It is necessary to complete the dataset preparation and model configuration according to the Prepare Datasets step and the file configuration step beforehand. Execute:
 
 ```
